@@ -1,0 +1,142 @@
+body {
+    background-color: rgba(7, 90, 153, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+}
+
+
+
+.box {
+    background-color: grey;
+    border: 0.4px solid;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 550px;
+    width: 550px;
+
+    opacity: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.box-header {
+    background-color:#1F2937;
+
+    height: 90px;
+    opacity: 1;
+    border-width: 1px;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    display: flex;
+    align-items: center;
+    
+}
+
+.form-element {
+    margin: 5px;
+}
+
+.get-color {
+    width: 61px;
+    height: 42px;
+    border-width: 0.5px;
+    background: grey;
+}
+
+.scheme {
+
+    background-color: #1F2937;
+    color: white;
+    width: 312px;
+    height: 42px;
+    
+    opacity: 1;
+    top: 23px;
+    left: 87px;
+    border-width: 1px;
+    border-radius: 6px;
+    padding-left: 10px;
+
+
+    font-family: Inter, sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+
+
+}
+
+.btn {
+    background-color: #1F2937;
+    color: white;
+    width: 123px;
+    height: 42px;
+    opacity: 1;
+    border-width: 1px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+select {
+    -webkit-appearance: none; /* For WebKit browsers (Chrome, Safari) */
+    -moz-appearance: none;    /* For Mozilla Firefox */
+    appearance: none;         /* Standard property */
+}
+
+
+.custom-select-wrapper {
+    position: relative;
+    display: inline-block; /* Or block, depending on layout */
+}
+
+.custom-select-wrapper::after {
+    content: '🔽'; /* Unicode character for a down arrow */
+    position: absolute;
+    right: 15px; /* Adjust horizontal position */
+    top: 50%;
+    transform: translateY(-50%); /* Vertically center the arrow */
+    pointer-events: none; /* Allows clicks to pass through to the select */
+    color: #555; /* Color of the arrow */
+}
+
+.main {
+    height: 424px;
+    display: flex;
+
+    border: solid;
+}
+
+.color {
+    width: 110px; 
+}
+
+.footer {
+    width: 550px;
+    height: 46px;
+    
+    margin-top: auto;
+    background: #1F2937;
+    display: flex;   
+}
+
+.footer > .color-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 110px;
+    color: white;
+    
+}
+
